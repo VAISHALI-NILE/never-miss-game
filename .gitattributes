@@ -1,0 +1,8 @@
+# Godot files use LF; keep them that way on every OS.
+* text=auto eol=lf
+*.aar binary
+*.png binary
+*.ogg binary
+*.otf binary
+*.ttf binary
+*.jar binary
